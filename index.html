@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today’s Letter</title>
+
+    <style>
+        /* Background */
+        body {
+            margin: 0;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #f6d365, #fda085, #fbc2eb);
+            background-size: 400% 400%;
+            animation: bgMove 12s ease infinite;
+        }
+
+        @keyframes bgMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* Letter Card */
+        .card {
+            width: 90%;
+            max-width: 600px;
+            max-height: 85vh;
+            overflow-y: auto;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(5px);
+            animation: fadeIn 1.2s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Date */
+        .date {
+            text-align: right;
+            font-size: 14px;
+            color: #777;
+        }
+
+        /* Heading */
+        h1 {
+            text-align: center;
+            color: #ff6b6b;
+        }
+
+        /* Text */
+        p {
+            line-height: 1.8;
+            color: #444;
+            font-size: 16px;
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            animation: float 10s linear infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) scale(0.5);
+                opacity: 0;
+            }
+
+            50% {
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-10vh) scale(1);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="date">19 February 2026</div>
+        <br>
+        <h1>Umar Jani</h1>
+
+        <p>
+            mn aj bht udas hu...dill bht udas hai...bht rona aa raha hai...
+            mn ny ak glti ki hai shyd... khush hona chahti thi... kash mera dill prh lety...
+        </p>
+
+        <p>
+            aj bs chahti hu koi mujhe aa k puch ly muj sy mujhe skoon nhi milta...
+            please pyar krlo thora sa i miss u...
+        </p>
+
+        <p>
+            kher shyd ap b kbhi yad kro...
+            mn umeed nhi chorny wali... ap mery bary mn socho ya na socho..
+        </p>
+
+        <p>
+            rozana tahajjud... 5 wakat ki nimaz... taraweeh... or roza... phir ab to laylatul qadar ki rat b aay gi...
+            mujhe umeed hai mery dill ki sun li jy gi...
+        </p>
+
+        <p>
+            Umar.. mn jesi nzr aati thi andr sy b wesi hi thi. mery andr apky liy koi dikawwa nhi tha.hansi mazak
+            sharart sb tha muj mn
+            lekin ab meri fitrat mn sirf sanjeedgi hai.. apny apny jesa bna diya mujhe... mery dill mn ak bhtt gehri c
+            udasi c hai.. mn apki qadar krti hu...
+            ap aksar mera dill dukha dety ho... mn sb kuch bhula deti hu...
+            <br>
+            <br>
+            mn janti hu hmary rasty alg hn. ap kbhi nhi mil skty shyd.phir bhi mn chahti hu k ap meri zindgi mn rho. mn
+            manti hu mn buri hu. jo ap expect krty thy wesa pyar kbhi krna nhi aya..
+            phir b apky liy mera hr jazba sacha tha or hmesa rhy ga b.
+            <br>
+            <br>
+            yr zruri nhi k ap b muj sy pyar kry. ye b zruri nhi hai k ap mujhe apni tawajo mn rkhy. lekin please bs itna
+            kr dena...
+            apny dill ko mery liy bnd mat krna... khula rkhna...
+            <br>
+            <br>
+            k agr mn kbhi thak jau.. rony lgu... har jau... or apko yad kru skoon k liy apki talash mn apky pas aau...
+            to meri apsy iltajah hai k mujhe kuch lamhy
+            rahat k dy sko.. kuch der apsy skoon ly skuu... mn bht yad krti hu apko... roti b hu..shyd kuch der k liy hi
+            sai ap mujhe naseeb to ho...i miss u and also love u.
+
+    </div>
+
+    <script>
+        // Floating Hearts
+        for (let i = 0; i < 30; i++) {
+            let heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = "❤";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = (6 + Math.random() * 6) + "s";
+            document.body.appendChild(heart);
+        }
+    </script>
+
+</body>
+
+</html>
